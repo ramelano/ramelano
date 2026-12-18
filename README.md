@@ -1,6 +1,6 @@
 # Merhaba, ben ramelano 👋
 
-Linux ortamları, siber güvenlik araçları, otomasyon ve pratik web uygulamaları geliştiriyorum.  
+Linux sistem yönetimi, siber güvenlik, ağ teknolojileri, otomasyon ve pratik web uygulamaları üzerine çalışıyorum.  
 Küçük, yerel çalışan ve işi kolaylaştıran araçlar üretmeyi seviyorum.
 
 ## Öne Çıkan Projeler
@@ -15,6 +15,8 @@ Küçük, yerel çalışan ve işi kolaylaştıran araçlar üretmeyi seviyorum.
 
 ## Kullandığım Teknolojiler
 
-- **Sistem & Güvenlik:** Linux (Parrot OS, Fedora, Debian, Ubuntu Server), Nmap, Bash
-- **Geliştirme:** Python, TypeScript, React, Vite, Flask, SQLite, Supabase
-- **Otomasyon & Araçlar:** Git, GitHub Actions, Docker
+- **Linux Sistem Yönetimi:** Debian, Ubuntu, Kali, Arch / Manjaro, Fedora, CentOS, Parrot OS · Bash betikleme, cron · systemd, journalctl · kullanıcı, grup ve sudoers yönetimi · LVM, fstab ve dosya sistemleri · apt, pacman, dnf · log analizi
+- **Ağ & Siber Güvenlik:** TCP/IP, DNS, DHCP, NAT · iptables, UFW, firewalld · SSH, OpenVPN, WireGuard · Nmap, Wireshark · fail2ban, AppArmor, SELinux
+- **Sunucu & Otomasyon:** Apache, Nginx, SSL/TLS · rsync, tar ve cron ile yedekleme · Git, GitHub Actions, Docker
+- **Geliştirme:** Python, TypeScript, React, Vite, Flask, SQLite, Supabase · HTML, CSS, JavaScript
+- **Tasarım:** Adobe Photoshop, Illustrator, After Effects
