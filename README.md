@@ -1,29 +1,50 @@
-# Merhaba, ben ramelano 👋
+# ramelano · MARH-LAB
 
-Linux sistem yönetimi, ağ güvenliği, sızma testi araçları, otomasyon ve pratik web uygulamaları geliştiriyorum.
+**Yazılım, otomasyon, Linux ve siber güvenlik**
 
-🌐 **Portföy:** [ramelano.github.io](https://ramelano.github.io/)
+Gerçek iş akışlarını kolaylaştıran web uygulamaları ve teknik araçlar geliştiriyorum. MARH-LAB ürün kimliği altında iş süreçleri, ölçü ve teklif yönetimi, veri analizi ve otomasyona odaklanıyorum.
 
-## Öne Çıkan Projeler
+[🌐 Portföy · TR / EN](https://ramelano.github.io/) · [📦 Tüm herkese açık depolar](https://github.com/ramelano?tab=repositories)
 
-| Proje | Açıklama | Teknoloji | Bağlantı |
-|---|---|---|---|
-| [secram-pro](https://github.com/ramelano/secram-pro) | Debian/Linux üzerinde Nmap tabanlı modüler zafiyet tarama platformu | Python, PySide6, Bash | [Repo](https://github.com/ramelano/secram-pro) |
-| [marh-lab](https://github.com/ramelano/marh-lab) | Admin ve üye panelli, Supabase senkronizasyonlu web uygulaması | TypeScript, React, Vite, Supabase | [Canlı](https://ramelano.github.io/marh-lab/) · [Repo](https://github.com/ramelano/marh-lab) |
-| [exif-forensics-tool](https://github.com/ramelano/exif-forensics-tool) | Görsel dosyaları için EXIF metadata ve adli analiz aracı | Python | [Repo](https://github.com/ramelano/exif-forensics-tool) |
-| [BinaryPortraitStudio](https://github.com/ramelano/BinaryPortraitStudio) | Fotoğrafları ikili (binary) portre sanatına dönüştüren tarayıcı aracı | HTML5, Canvas, JavaScript | [Canlı](https://ramelano.github.io/BinaryPortraitStudio/) · [Repo](https://github.com/ramelano/BinaryPortraitStudio) |
-| [PhantomTrace-v2](https://github.com/ramelano/PhantomTrace-v2) | Takipçi snapshot karşılaştırma ve analiz aracı | Python, Flask, SQLite | [Repo](https://github.com/ramelano/PhantomTrace-v2) |
+## Öne çıkan proje · Cametrik
 
-## Teknik Yetkinlikler
+**MARH-LAB | Cam Balkon Teklif, Müşteri & Muhasebe**
 
-- **Linux & Sistem Yönetimi:** Debian, Ubuntu, Parrot OS, Kali, Arch/Manjaro, Fedora, CentOS · Bash betikleme (`if/else`, döngüler, fonksiyonlar, `cron`, pipe/yönlendirme), `sed`, `awk`, `grep`, `cut`, `xargs` · kullanıcı/sudoers (`adduser`, `usermod`, `groupadd`, `passwd`, `chage`) · depolama (`ext4`, `XFS`, `LVM`, `fstab`, `fdisk`, `parted`, `lsblk`, `df`, `du`) · servis/süreç (`systemd`, `systemctl`, `journalctl`, `ps`, `top`, `htop`, `nice`) · paket yönetimi (`apt`, `dpkg`, `pacman`, `yay`, `dnf`, `rpm`, `snap`) · log analizi (`syslog`, `dmesg`, `auth.log`, `kern.log`, `logrotate`) · `Vim`, `Nano`, `Zsh`, `tmux`, `screen`
-- **Ağ, Sunucu & Uzaktan Erişim:** TCP/IP, DNS, DHCP, NAT, temel yönlendirme, port yönetimi, ağ segmentasyonu, kullanıcı izolasyonu · `ip`, `ss`, `netstat`, `ifconfig`, `traceroute`, `ping` · `iptables`, `UFW`, `firewalld` · `OpenVPN`, `WireGuard` · anahtar tabanlı `OpenSSH` (`ssh-keygen`, `ssh-copy-id`, `scp`, `rsync`), FTP/SFTP · Apache, Nginx, virtual host, SSL/TLS · izleme & yedekleme (`glances`, `vnstat`, `iotop`, `free`, `vmstat`, `tar`, `cron`)
-- **Siber Güvenlik — Savunma & Sıkılaştırma:** `fail2ban`, `AppArmor`, `SELinux`, `ClamAV`, `chkrootkit`
-- **Siber Güvenlik — Keşif, Analiz & Sızma Testi:** `Nmap`, `Wireshark`, `Kismet`, `Maltego`, `Metasploit`, `SQLMap`, `Hydra`, `John the Ripper`, `Ettercap`
-- **Yazılım, Web & Otomasyon:** Python, TypeScript, React, Vite, Flask, SQLite, Supabase, HTML5, CSS3, JavaScript (Front-End), HTML5 Canvas, Git, GitHub Actions, Docker
-- **Tasarım & Multimedya:** Adobe Photoshop (İleri), Adobe Illustrator (Orta), Adobe After Effects (Orta)
+Ölçü girişi, teknik çizimler, fiyat ve maliyet hesapları, A4 PDF belgeleri, müşteri yönetimi ve muhasebe iş akışlarını bir araya getiren web uygulaması.
 
-## Sertifikalar & Diller
+- React · TypeScript · Vite · Supabase
+- Otomatik testler, CI/CD ve GitHub Pages dağıtımı
 
-- **Sertifikalar:** Bilgisayar İşletmenliği · Adobe After Effects ile Multimedya Tasarımı
-- **Diller:** Türkçe (Ana dil) · İngilizce (B1 → B2)
+[Canlı uygulama](https://ramelano.github.io/cametrik/) · [Kaynak kod](https://github.com/ramelano/cametrik)
+
+## Seçili projeler
+
+| Proje | Ne yapıyor? | Teknoloji |
+| :--- | :--- | :--- |
+| [SecRam-Pro](https://github.com/ramelano/secram-pro) | Linux için yetkili güvenlik değerlendirmesi ve raporlama | Python, PySide6, Nmap, SQLite |
+| [Test Randevu Planlayıcı](https://github.com/ramelano/test-randevu-planlayici) | PDF destekli, anonim zaman dilimi odaklı planlama | TypeScript, Vite, Supabase, PDF.js |
+| [Binary Portrait Studio](https://github.com/ramelano/BinaryPortraitStudio) | Animasyonlu ikili portre sanatı · [Canlı demo](https://ramelano.github.io/BinaryPortraitStudio/) | HTML5, Canvas, JavaScript |
+| [EXIF Forensics Tool](https://github.com/ramelano/exif-forensics-tool) | Görsel meta veri inceleme | Python, Pillow |
+| [PhantomTrace](https://github.com/ramelano/phantomtrace) | Yetkili kaynaklardan sağlanan snapshot dosyalarının yerel karşılaştırması | Python, Flask, SQLite, JavaScript |
+
+## Teknik odak
+
+| Alan | Araçlar ve teknolojiler |
+| :--- | :--- |
+| **Yazılım & web** | TypeScript, React, Vite, JavaScript, Python, Flask, HTML, CSS |
+| **Veri & otomasyon** | Supabase, PostgreSQL, SQLite, Bash, Git, GitHub Actions, Docker |
+| **Test & kalite** | Vitest, Playwright, TypeScript, CI/CD |
+| **Linux & ağ** | Debian, Ubuntu, systemd, Nginx, OpenSSH, WireGuard, TCP/IP |
+| **Siber güvenlik** | Nmap, Wireshark, güvenlik duvarları, savunma ve sistem sıkılaştırma |
+| **Tasarım** | Adobe Photoshop, Illustrator, After Effects |
+
+Daha ayrıntılı, aranabilir teknik yetenekler [portföy sitemde](https://ramelano.github.io/#skills).
+
+## Sertifikalar ve diller
+
+- Bilgisayar İşletmenliği · Adobe After Effects ile Multimedya Tasarımı
+- Türkçe (ana dil) · İngilizce (B1 → B2)
+
+---
+
+**EN** · Independent software, automation, Linux and cybersecurity projects. Explore Cametrik and selected public repositories above, or visit my [bilingual portfolio](https://ramelano.github.io/) for project details and technical skills.
